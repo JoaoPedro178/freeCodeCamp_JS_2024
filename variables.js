@@ -50,7 +50,7 @@
 
 //let course = {
 //    name: 'JavaScript for Beginners',
-    hours: 3
+//    hours: 3
 //};
 //console.log(course.name);
 //console.log(course.hours);
