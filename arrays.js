@@ -150,3 +150,65 @@
 // });
 
 // console.log(employees);
+
+// const numbers = [2, 4, 6, 8, 10];
+
+// const areAllEven = numbers.every((number) => {
+//     return number % 2 === 0;
+// });
+
+// console.log(`areAllEven: ${areAllEven}`);
+
+// const numbers = [1, 3, 5, 8, 11];
+// const hasOneEvenNumber = numbers.some(number => number % 2 === 0);
+
+// console.log(`hasOneEvenNumber: ${hasOneEvenNumber}`);
+
+// const numbers = [1, 2, 3, 4, 5, 6];
+// const evenNumbers = numbers.filter(number => number % 2 === 0);
+// console.log(evenNumbers);
+
+// const employees = [
+//     {id: 1, name: 'Alice', role: 'Developer'},
+//     {id: 2, name: 'Bob', role: 'Designer'},
+//     {id: 3, name: 'Charlie', role: 'Developer'},
+//     {id: 4, name: 'Daniele', role: 'Manager'}
+// ]
+
+// const developers = employees.filter(employee => employee.role === 'Developer');
+
+// console.log(developers);
+
+// const numbers = [1, 2, 3, 4];
+// const multipliedByTwo = numbers.map(number => number * 2);
+// console.log(multipliedByTwo);
+
+// const characters = ['a', 'b', 'c', 'd'];
+// const upperCaseCharacters = characters.map(character => character.toUpperCase());
+// console.log(upperCaseCharacters);
+
+// const employees = [
+//     {id: 1, name: 'Alice', email: 'AliCe@gmail.com'},
+//     {id: 2, name: 'Bob', email: 'STeVen@gmail.com'},
+//     {id: 3, name: 'Charlie', email: 'Joe@gmail.com'}
+// ]
+
+// const updatedEmployees = employees.map(employee => ({
+//     ...employee,
+//     email: employee.email.toLowerCase()
+// }));
+
+// console.log(employees);
+// console.log(updatedEmployees);
+
+// const numbers = [1, 10, 5, 14];
+// let sum = 0;
+
+// for (const num of numbers)
+//     sum += num;
+
+// console.log(`Total sum: ${sum}`);
+
+// const sum = numbers.reduce((accumulator, currentValue) => accumulator + currentValue, 0);
+// console.log(`Total sum: ${sum}`);
+
